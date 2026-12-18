@@ -1,0 +1,60 @@
+== LABOUR BASE ==
+benefits multiplier (office & admin support, ECEC Sept 2026): 1.5041
+all-civilian fallback multiplier: 1.4615
+CSR fully loaded $/hr: 32.38 (wage 21.53 + 10.85)
+proofreader fully loaded $/hr: 36.97
+
+== $ PER REVIEWED TASK, CSR BASE ==
+| items/hr | wage only | fully loaded | note |
+| 30 | $0.718 | $1.079 | study minimum |
+| 40 | $0.538 | $0.810 | raised floor |
+| 60 | $0.359 | $0.540 | best observed |
+
+== VENDOR FEE VS THE PERSON ==
+custom object, first 50K/mo    $0.080 = 9.9% of $0.810 review labour (10.1x)
+image, first 100K/mo           $0.030 = 3.7% of $0.810 review labour (27.0x)
+MTurk-bundled minimum task     $0.012 = 1.5% of $0.810 review labour (67.5x)
+
+== REVIEW SHARE -> COST OF REVENUE (inference $0.15/task) ==
+| review share | review $/task produced | review share of cost of revenue | margin at $0.50 |
+| escalation (published model) (20%) | $0.162 | 51.9% | 37.6% |
+| half (our middle bracket) (50%) | $0.405 | 73.0% | -11.0% |
+| approval (published model) (100%) | $0.810 | 84.4% | -91.9% |
+
+== THE 40%% THRESHOLD ==
+with inference $0.15/task, review is 40% of cost of revenue once 12.4% of tasks are reviewed
+with inference $0.05/task, review is 40% of cost of revenue once 4.1% of tasks are reviewed
+with inference $0.02/task, review is 40% of cost of revenue once 1.6% of tasks are reviewed
+
+== THREE VOLUMES, ESCALATION SHARE (20%%) ==
+| tasks/month | tasks reviewed | review cost | vendor fee | inference | total | $/task | margin at $0.50 | reviewer FTE |
+| 10,000 | 2,000 | $1,619 | $160 | $1,500 | $3,279 | $0.328 | 34.4% | 0.3 |
+| 50,000 | 10,000 | $8,096 | $800 | $7,500 | $16,396 | $0.328 | 34.4% | 1.6 |
+| 250,000 | 50,000 | $40,479 | $4,000 | $37,500 | $81,979 | $0.328 | 34.4% | 7.8 |
+
+== COSTS PEOPLE LEAVE OUT (per reviewed task unless stated) ==
+training, amortised: 7.0 paid h + 1.12 trainer h = $263.11 per reviewer; over 6800 reviewed items = $0.039/task
+training, as capacity lost: 7.0 h = 280 reviewed items of output
+weekly calibration meeting, 1 h per reviewer: 40 items of capacity, $32.38
+second reviewer on 10% of tasks: +$0.081/task (10.0% on the review line)
+QA sample of 10% of reviewer output: +$0.081/task (10.0%)
+one reviewer clears 320 tasks in an 8-hour day
+50,000 tasks/month at 20% = 10,000 reviews = 1.6 reviewer FTE
+batch review once daily: median wait ~12 h, p95 ~24 h; a reviewer-day lost is +320 tasks of backlog
+
+== PUBLISHED TIME SAVINGS: A SPREAD, NOT A NUMBER ==
+PMC13626751 auditor review: 8.77 -> 8.06 min/note = 8.1% faster
+Academic Radiology report QC: 51.0 s -> 11.0 s = 78% faster (expert over-read vs GPT-4o pre-screen)
+same study, supplementary arm: 24.3 s human vs 15.4 s AI-assisted = 37% faster
+
+== SENSITIVITY (around 40 items/hr, $0.810) ==
+| input | -20% | base | +20% | swing |
+| throughput | $0.675 | $0.810 | $1.012 | 41.7% |
+| reviewer wage | $0.648 | $0.810 | $0.971 | 40.0% |
+| benefits load | $0.538 (none) | $0.810 | $0.971 | 53.5% |
+| review share (from 20%) | $0.130/task produced | $0.162 | $0.194 | 40.0% |
+| vendor fee (from $0.08) | $0.064 | $0.080 | $0.096 | 20.0% (±$0.016/task, 2.0% of the review line) |
+
+== SPREAD ACROSS PUBLISHED THROUGHPUTS (do not pair wages across task types) ==
+range 7.44 to 327.3 items/hr = 44x; at the CSR wage that is $0.10 to $4.35 per item — a pairing this model rejects
+within the single annotation study: 30 to 60/hr = 50% swing

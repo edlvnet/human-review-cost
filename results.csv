@@ -1,0 +1,42 @@
+table,row,column,value
+review_share,escalation (published model),review_cost_per_task,0.1619
+review_share,escalation (published model),share_of_cost_of_revenue,0.5191
+review_share,escalation (published model),margin_at_price,0.3762
+review_share,half (our middle bracket),review_cost_per_task,0.4048
+review_share,half (our middle bracket),share_of_cost_of_revenue,0.7296
+review_share,half (our middle bracket),margin_at_price,-0.1096
+review_share,approval (published model),review_cost_per_task,0.8096
+review_share,approval (published model),share_of_cost_of_revenue,0.8437
+review_share,approval (published model),margin_at_price,-0.9192
+threshold,review_is_40pct_of_cost_at_inference_0.15,review_share,0.1235
+threshold,review_is_40pct_of_cost_at_inference_0.05,review_share,0.0412
+threshold,review_is_40pct_of_cost_at_inference_0.02,review_share,0.0165
+volumes,10000_tasks_per_month,review_cost,1619.16
+volumes,10000_tasks_per_month,vendor_fee,160.0
+volumes,10000_tasks_per_month,total_cost,3279.16
+volumes,10000_tasks_per_month,cost_per_task,0.3279
+volumes,10000_tasks_per_month,reviewer_fte,0.31
+volumes,50000_tasks_per_month,review_cost,8095.82
+volumes,50000_tasks_per_month,vendor_fee,800.0
+volumes,50000_tasks_per_month,total_cost,16395.82
+volumes,50000_tasks_per_month,cost_per_task,0.3279
+volumes,50000_tasks_per_month,reviewer_fte,1.56
+volumes,250000_tasks_per_month,review_cost,40479.09
+volumes,250000_tasks_per_month,vendor_fee,4000.0
+volumes,250000_tasks_per_month,total_cost,81979.09
+volumes,250000_tasks_per_month,cost_per_task,0.3279
+volumes,250000_tasks_per_month,reviewer_fte,7.81
+sensitivity,throughput_up,cost_per_reviewed_task,0.6747
+sensitivity,throughput_down,cost_per_reviewed_task,1.012
+sensitivity,wage_up,cost_per_reviewed_task,0.9715
+sensitivity,wage_down,cost_per_reviewed_task,0.6477
+sensitivity,benefits_off,cost_per_reviewed_task,0.5383
+sensitivity,benefits_up,cost_per_reviewed_task,0.9715
+sensitivity,review_share_up,cost_per_task_produced,0.1943
+sensitivity,review_share_base,cost_per_task_produced,0.1619
+sensitivity,review_share_down,cost_per_task_produced,0.1295
+sensitivity,vendor_up,vendor_fee_per_object,0.096
+sensitivity,vendor_base,vendor_fee_per_object,0.08
+sensitivity,vendor_down,vendor_fee_per_object,0.064
+sensitivity,vendor_swing_pm,pct_of_vendor_fee,20.0
+sensitivity,vendor_swing_pm,pct_of_review_line,1.98

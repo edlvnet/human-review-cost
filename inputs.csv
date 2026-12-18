@@ -1,0 +1,15 @@
+input,value,unit,base,publisher,date
+CSR median hourly wage,21.53,USD/hour,"SOC 43-4051, US national, May 2025 (mean 22.40, annual median 44770)",BLS OEWS,2026-05-15
+Proofreader median hourly wage,24.58,USD/hour,"SOC 43-9081, US national, May 2025",BLS OEWS,2026-05-15
+"Benefits multiplier, office & admin support",1.5041,ratio,"total comp 38.55 / wages 25.63, Sept 2026",BLS ECEC Table 2,2026-12-16
+"Benefits multiplier, all civilian",1.4615,ratio,"total comp 50.10 / wages 34.28, Sept 2026",BLS ECEC Table 2,2026-12-16
+"Review throughput, floor",30,items/hour,"6 attributes per post, 8 annotators, 17 h/week x 10 weeks",arXiv 2408.00880,read 2026-12-17
+"Review throughput, raised floor",40,items/hour,group exceeding the floor,arXiv 2408.00880,read 2026-12-17
+"Review throughput, best observed",60,items/hour,'some consistently handling 60 posts per hour',arXiv 2408.00880,read 2026-12-17
+"A2I workflow fee, custom object",0.08,USD/object,"first 50K reviewed objects/month, us-east-1; excludes reviewer pay",AWS price list API,2026-09-11
+"A2I workflow fee, image or page",0.03,USD/object,"first 100K reviewed objects/month, us-east-1; excludes reviewer pay",AWS price list API,2026-09-11
+"Review share, escalation model",0.2,share of tasks,"51 deployments, 41 organisations: 'exceptions or sample <=20%'",Stanford Digital Economy Lab,2026-04
+"Review share, '20% or less checked'",0.2,share of content,"n=1,491 respondents in 101 nations whose orgs use gen AI",McKinsey,fielded 2024-07
+"Review share, 'all content reviewed'",0.27,share of respondents,"same survey; org-level, not a task-level share",McKinsey,fielded 2024-07
+Inference cost per task (illustration),0.15,USD/task,carried from 'The 70% ceiling' worked example; substitute your own,Blulama,2026-12-16
+Price per task (illustration),0.5,USD/task,carried from 'The 70% ceiling' worked example; substitute your own,Blulama,2026-12-16
