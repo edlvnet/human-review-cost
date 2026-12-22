@@ -1,5 +1,7 @@
 # Human review cost per AI task
 
+[![reproduce](https://github.com/edlvnet/human-review-cost/actions/workflows/reproduce.yml/badge.svg)](https://github.com/edlvnet/human-review-cost/actions/workflows/reproduce.yml)
+
 The model behind *Human review costs $0.81 a task. Your business case does not have it.*
 
 It computes two lines of arithmetic and everything in the article follows from them:
